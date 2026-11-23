@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Price Finder"
+  short_description: "Compare verified product prices in Vietnam"
+  default_prompt: "Use $smart-price-finder to find the lowest verified total price for this product in Vietnam."
