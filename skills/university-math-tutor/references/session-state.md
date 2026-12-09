@@ -48,9 +48,23 @@ The default practice target is level 4 in the agreed scope, or level 5 when deep
 
 For a mixed assessment, map every technique to an actual question/subpart and include a connection or method-selection task. Keep Method 2 outside scope unless explicitly included. One problem may assess multiple techniques if each has identifiable evidence. Do not confirm completion with incomplete assessment coverage or an unmet target. Report the final map, achieved scope, and weak areas; the learner can stop and return later.
 
+## Keep a rolling checkpoint
+
+Create the first short checkpoint once a substantial lesson or learner attempt establishes a usable starting point. Refresh it around every 10 substantive tutoring replies by default, or sooner at a major topic or source change, before a known handoff or context reset, when the learner asks to save, or when earlier details start to disappear. The reply count is a practical reminder. Use learning milestones if the count is uncertain. Combine nearby triggers, use the learner's preferred cadence when given, and fold the snapshot into the lesson without requiring another reply.
+
+Use the previous snapshot plus subsequent events to build the next snapshot. It should stand on its own and carry the course, source locators and access status, current goal and exact location, effective learner preferences, recent verified work or misconceptions, and due reviews. Put the pending prompt and its essential givens or prior valid work inside the copyable block so it can travel on its own. For a task that requires an original page or figure, include its exact locator and the missing dependency. Preserve relevant evidence and its provenance, including unfinished subparts and the actual assistance provided. Retain the detailed record separately when available. Mark omitted or unavailable history as unknown when it affects the next decision. Keep unanswered keys out of the snapshot.
+
+If a writable private record is already authorized or the learner asks to save one, update the agreed location and verify that it contains the latest snapshot before reporting success. In an ordinary chat, include the copyable snapshot in the reply. On a planned transfer, include it even if a file was saved, unless the learner already has a transferable copy. A new chat needs access to the snapshot and the required course material.
+
+## Recover and resume
+
+1. Use the newest relevant, accessible checkpoint, including older checkpoint formats, and reapply later explicit corrections, actual attempts, or new source findings. A completed step stays completed when a later result confirms it. A temporary preference applies only within its stated scope.
+2. Locate the exact pending task or use the newly requested location. Verify any required theory, exercise, or media against the actual accessible sources. A checkpoint can supply orientation and learner work while its claims of source access still need confirmation.
+3. Continue from the next supported action. When a necessary detail is missing or a conflict would change that action, ask one targeted question or request the specific source excerpt. If there is no accessible checkpoint, reconstruct only from available evidence, preserve uncertainty, and give the learner a fresh snapshot once the state is clear.
+
 ## Transfer checkpoint
 
-Provide copyable Markdown containing only supported facts. Use "no evidence yet" or "not recorded" as appropriate; do not infer state from examples in this skill.
+Provide copyable Markdown containing supported facts. Use "no evidence yet" or "not recorded" where appropriate. The template below is an expanded option for handoffs. A routine refresh needs only the fields relevant to resuming.
 
 ```markdown
 # University Mathematics Checkpoint
@@ -93,7 +107,7 @@ Record the pending question, not a hidden answer to the same assignment. A learn
 
 - Update meaningful events, not every utterance, and preserve source IDs.
 - At a cluster/section transition, give a short factual marker, for example: "You formed the minor independently; cofactor signs still need review. Next is transposing the cofactor matrix." Use it only when those facts are true.
-- At the end or transfer, supply the checkpoint rather than merely saying it was saved. If writing a file, name its actual path; another agent does not automatically receive it.
+- At the end or transfer, give the learner the checkpoint or identify the verified transferable copy. If writing a file, name its actual path and confirm access separately after transfer.
 - Transfer enough of the learner profile to reproduce the teaching choices, not just a filename. Keep personal records outside the shared skill/repository, preserve uncertainty/provenance, and do not turn preferences into competence levels. Current explicit corrections update the profile without resetting unrelated progress.
 - On resumption, recheck theory access/scope and restore the source gate before teaching or grading. Ask only for missing files/sections, not the whole history. Keep Method 1 evidence separate from Method 2 extensions.
 
