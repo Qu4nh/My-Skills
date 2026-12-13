@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ultimate IELTS Coach"
+  short_description: "Learn IELTS methods, practise and adapt your weekly plan"
+  default_prompt: "Use $ultimate-ielts-coach to assess my IELTS starting point and teach my first free lesson."
