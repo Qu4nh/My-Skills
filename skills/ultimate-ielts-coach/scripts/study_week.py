@@ -2,7 +2,7 @@
 import argparse
 import json
 import uuid
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 
@@ -23,7 +23,42 @@ def fold(line):
     yield bytes(buf)
 
 
-def render(items, alert=None):
+def validate_limits(sessions, limits):
+    """An explicit budget is a whitelist. Missing dates have no study time."""
+    if (not isinstance(limits, dict) or "minutes_by_date" not in limits
+            or set(limits) - {"minutes_by_date", "exam_date"}):
+        raise ValueError("Limits need minutes_by_date and optionally exam_date")
+
+    def day(value):
+        if not isinstance(value, str) or date.fromisoformat(value).isoformat() != value:
+            raise ValueError("Dates must use YYYY-MM-DD")
+        return date.fromisoformat(value)
+
+    exam = day(limits["exam_date"]) if "exam_date" in limits else None
+    slots = limits["minutes_by_date"]
+    if not isinstance(slots, dict):
+        raise ValueError("minutes_by_date must map local dates to available minutes")
+    remaining = {}
+    for key, minutes in slots.items():
+        if type(minutes) is not int or not 0 <= minutes <= 1440:
+            raise ValueError("Available minutes must be integers from 0 to 1440")
+        remaining[day(key)] = minutes
+    for start, end, _, _ in sessions:
+        cursor = start
+        while cursor < end:
+            current = cursor.date()
+            if exam and current >= exam:
+                raise ValueError(f"No study sessions on or after the exam ({exam})")
+            stop = min(end, datetime.combine(current, datetime.min.time()) + timedelta(days=1))
+            used = int((stop - cursor).total_seconds() // 60)
+            available = remaining.get(current, 0)
+            if used > available:
+                raise ValueError(f"{current}: {used} minutes requested, {available} remaining")
+            remaining[current] = available - used
+            cursor = stop
+
+
+def render(items, alert=None, limits=None):
     if not isinstance(items, list) or not items:
         raise ValueError("Provide a nonempty JSON array")
     if alert is not None and (type(alert) is not int or not 0 <= alert <= 1440):
@@ -44,6 +79,8 @@ def render(items, alert=None):
             raise ValueError("Duration must be 1 to 1440 minutes")
         sessions.append((start, start + timedelta(minutes=minutes), row["title"], row["task"]))
     sessions.sort()
+    if limits is not None:
+        validate_limits(sessions, limits)
     limit = sessions[0][0].date() + timedelta(days=7)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Ultimate IELTS Coach//Study Week//EN"]
@@ -72,13 +109,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("plan", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--limits", type=Path, help="optional JSON availability and exam date")
     parser.add_argument("--alert", type=int, help="minutes before start, 0 for on time")
     args = parser.parse_args()
     try:
         if args.output.suffix.lower() != ".ics":
             raise ValueError("Choose a new .ics output path")
         items = json.loads(args.plan.read_text(encoding="utf-8-sig"))
-        result = render(items, args.alert)
+        limits = None
+        if args.limits is not None:
+            limits = json.loads(args.limits.read_text(encoding="utf-8-sig"))
+            if limits is None:
+                raise ValueError("Expected a limits object")
+        result = render(items, args.alert, limits)
         with args.output.open("xb") as stream:
             stream.write(result)
     except (ValueError, OverflowError, OSError) as exc:

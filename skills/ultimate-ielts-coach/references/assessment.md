@@ -20,7 +20,7 @@ Use [official scoring, descriptors, samples and format pages](resources.md) for 
 
 ## Decide the next week
 
-Protect required section floors, then prioritize recurring errors with a clear repair. When evidence is sparse, reserve time to measure it. If the goal is distant, alternate instruction, deliberate practice and fresh checks. Near an exam shift toward realistic task combinations and review. If the remaining time is short, name the trade-off and reduce scope. Never promise a band jump by a deadline.
+Apply the [calendar, review and handoff rules](long-term.md) before assigning slots. Protect required section floors, then prioritize recurring errors with a clear repair. When evidence is sparse, reserve time to measure it. If the goal is distant, alternate instruction, deliberate practice and fresh checks. Near an exam shift toward realistic task combinations and review. If the remaining time is short, name the trade-off and reduce scope. Never promise a band jump by a deadline.
 
 Each plan includes one measurable weekly outcome, the available days, one session task per slot, time including review, material, what to submit and a fallback for a busy day. Use a calendar date only when known. Keep a recovery slot when possible.
 
@@ -51,8 +51,9 @@ Return a short copyable record after a substantial session, before a handoff, or
 
 ```text
 As of / module / exam window / target and section floors
-Language / minutes this week / remaining slots
+Language and access / usual weekdays and minutes / temporary changes and expiry / time left
 Listening | Reading | Writing | Speaking — source, first attempt, conditions, gaps
+Recent complete mocks by date in L/R/W/S order / floors missed / exposed tasks
 Recurring error → evidence → repair → date for fresh check
 What was taught / what was demonstrated unaided
 Pending task — exact prompt or source locator, time, required submission
