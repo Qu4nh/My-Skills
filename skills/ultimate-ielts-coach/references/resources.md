@@ -1,6 +1,8 @@
 # Free IELTS library
 
-Use the smallest useful selection. When the learner wants two sources and Vietnamese explanation, start with The Forum for instruction and IELTS Liz for drills. For English instruction use Liz with IELTS Advantage. Keep official materials available for calibration. Respect a request for a complete library by sharing this index. Choose by task, language, access and quality of feedback.
+For targeted practice, use [the exercise index by question type](practice-by-task.md). It pairs each problem with a first choice and an observable task. Use DailyDictation for decoding, DOL Tự Học for guided review, YouPass for Vietnamese explanations and models, STUDY4 for timed sections, and Engnovate for drills by type. Check access before relying on automatic feedback.
+
+When the learner wants two sources, pair one method lesson with one exercise. For Vietnamese instruction start with The Forum or YouPass. For English use Liz or IELTS Advantage. Keep official materials for calibration. For a complete library share both this index and the exercise index.
 
 ## Official material and scoring
 
@@ -20,16 +22,18 @@ Use the smallest useful selection. When the learner wants two sources and Vietna
 - **Start** with [The Forum listening workshop in Vietnamese](https://www.youtube.com/watch?v=ShdSBCiFIsE) or [Liz on multiple choice](https://ieltsliz.com/ielts-listening-multiple-choice-essential-tips/). Predict what will distinguish each option before listening.
 - **Try** [Liz's turtle conservation audio, questions, transcript and key](https://ieltsliz.com/ielts-multiple-choice-listening-turtles/). Record an answer before opening the transcript. Explain the most tempting rejected option.
 - **Vietnamese alternative**. [Nguyen Huyen's multiple choice strategy](https://ielts-nguyenhuyen.com/kinh-nghiem-lam-ielts-listening-multiple-choice/) and [practice day 3](https://ielts-nguyenhuyen.com/ielts-listening-practice-day-3-multiple-choice-questions/). Compare the wording in the recording and the answer.
-- For maps, matching or note completion choose the corresponding official sample above. A written text can support decoding work after the attempt.
+- For maps, matching or note completion use the [Listening task index](practice-by-task.md#listening). A written text can support decoding work after the attempt.
 
 ### Reading
 
 - **Start** with [The Forum on True, False and Not Given](https://www.youtube.com/watch?v=ZMObgrKBpRQ) or [Liz's decision rules](https://ieltsliz.com/ielts-true-false-not-given-essential-tips/).
 - **Try** [four practice passages](https://ieltsliz.com/true-false-not-given-ielts-reading-practice/). Use the Thames Tunnel first. Ask for the deciding sentence or the exact missing fact beside each answer.
 - **Vietnamese alternative**. [Nguyen Huyen's TFNG exercise](https://ielts-nguyenhuyen.com/ielts-reading-bai-tap-true-false-not-given-1/) and [guided Cambridge 13 Test 1 Passage 1 analysis](https://ielts-nguyenhuyen.com/huong-dan-giai-ielts-reading-cambridge-13-test-1-passage-1/). Use an authorized copy for any textbook dependency.
-- For headings, matching and diagram labels use the official samples. Check the heading against a one-line summary of the entire paragraph.
+- For headings, matching and diagram labels use the [Reading task index](practice-by-task.md#reading). Check the heading against a one-line summary of the entire paragraph.
 
 ### Writing
+
+For specific visuals, letter types and essay questions, choose a [Writing exercise](practice-by-task.md#writing) before revealing a model.
 
 - **Task 2 reasoning**. [The Forum on developing an idea](https://www.youtube.com/watch?v=qpLsXh66lY4) → [IELTS Advantage body paragraph](https://www.ieltsadvantage.com/2015/05/21/write-supporting-paragraph-ielts/) → [Liz on examples](https://ieltsliz.com/ielts-video-lesson-writing-task-2/). Follow one claim from reason to consequence and example.
 - **Try** [education prompts](https://ieltsliz.com/100-ielts-essay-questions/education/) or [100 practice questions](https://www.ieltsadvantage.com/2015/07/15/100-ielts-writing-sample-questions/). Draft before comparing with [IELTS Advantage opinion essay examples](https://www.ieltsadvantage.com/2015/03/16/writing-task-two-opinion-essay/). Preserve the learner's position during revision.
@@ -38,6 +42,8 @@ Use the smallest useful selection. When the learner wants two sources and Vietna
 - **General Training Task 1**. Use the General Training sample letters above. Check recipient, purpose, tone and all bullets before studying the sample response.
 
 ### Speaking
+
+Use [prompts by part](practice-by-task.md#speaking) to connect a personal long turn to a discussion of the same topic.
 
 - **Start** with [The Forum on Part 1](https://www.youtube.com/watch?v=EkyYyXTqw5Y) or [IELTS Advantage on extending answers](https://www.ieltsadvantage.com/2015/10/15/extending-ielts-part-1-answers/). Add one relevant detail and stop when the thought is complete.
 - **Try** [Liz's video interview](https://ieltsliz.com/ielts-speaking-practice-test-video/) and [British Council speaking mocks](https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/speaking). Record a first attempt, review one issue, then answer a different question on the same theme.
